@@ -1,5 +1,16 @@
 # Changelog
 
+## [1.1.2](https://github.com/mertkayacs/ultramod/compare/v1.1.1...v1.1.2) (2026-12-27)
+
+
+### Bug Fixes
+
+* **doctor:** report failed Claude probes instead of missing/uninstalled ([#90](https://github.com/mertkayacs/ultramod/issues/90)) ([3d456ba](https://github.com/mertkayacs/ultramod/commit/3d456ba98c4c1467f1d6cf9afc969a7f38b6e6f8))
+* **guard:** list secret-path allowances in /ultra allow ([#100](https://github.com/mertkayacs/ultramod/issues/100)) ([abe7b0d](https://github.com/mertkayacs/ultramod/commit/abe7b0db2081d957d32f3e5011288ff5281d2a37))
+* **hud:** load active project set before starting HUD timer ([#93](https://github.com/mertkayacs/ultramod/issues/93)) ([120cf54](https://github.com/mertkayacs/ultramod/commit/120cf5411bdd5644705abbda3918b476d9fc1448))
+* **hud:** turn unknown rate-limit kinds into readable labels ([#101](https://github.com/mertkayacs/ultramod/issues/101)) ([0a8914c](https://github.com/mertkayacs/ultramod/commit/0a8914c00b88307d4bdc87e594ba4e75fc9c2fe2))
+* retry user pin reads after transient failure ([#92](https://github.com/mertkayacs/ultramod/issues/92)) ([b12cfe3](https://github.com/mertkayacs/ultramod/commit/b12cfe3c4e9ddb170e9bb2cf6f31b7d94aebd77d))
+
 ## [1.1.1](https://github.com/mertkayacs/ultramod/compare/v1.1.0...v1.1.1) (2026-12-26)
 
 
